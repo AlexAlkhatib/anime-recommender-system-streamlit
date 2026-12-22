@@ -1,25 +1,18 @@
-# 🎈 Blank app template
+# Anime Recommender System
 
-A simple Streamlit app template for you to modify!
+Application Streamlit de recommandation d'animés (content-based filtering).
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Lancer l'application
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://anime-recommender-system-app.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Fichiers
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+- `streamlit_app.py` : application
+- `requirements.txt` : dépendances
+- `pyproject.toml` : métadonnées du projet

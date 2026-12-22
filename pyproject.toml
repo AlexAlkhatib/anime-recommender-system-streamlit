@@ -1,12 +1,14 @@
 [project]
-name = "blank-app-template"
+name = "anime-recommender-system-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Anime Recommender System avec Streamlit et KaggleHub"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scikit-learn>=1.6",
+    "scipy>=1.13",
+    "kagglehub>=1.0.0",
 ]
-
-[tool.uv]
-package = false
