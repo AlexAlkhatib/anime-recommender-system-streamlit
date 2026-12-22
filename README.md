@@ -1,4 +1,4 @@
-# Anime Recommender System
+# 🎌 Anime Recommender System
 
 Application Streamlit de recommandation d'animés (content-based filtering).
 
